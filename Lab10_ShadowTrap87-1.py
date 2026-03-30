@@ -40,3 +40,4 @@ def process_file(self):
         return False
     
     translator = str.maketrans("", "", string.punctuation)
+    fh = None
