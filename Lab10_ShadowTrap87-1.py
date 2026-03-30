@@ -121,3 +121,5 @@ def main():
 
         selected_path = files[choice]
         print(f"\nProcessing '{selected_path.name}'...\n")
+
+        analyzer = WordAnalyzer(selected_path)
