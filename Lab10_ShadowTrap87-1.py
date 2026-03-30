@@ -78,3 +78,5 @@ def print_report(self):
         return
         
     sorted_words = sorted(self.__frequencies.key())
+
+    for word in sorted_words:
