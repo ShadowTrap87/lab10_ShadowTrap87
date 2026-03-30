@@ -81,3 +81,7 @@ def print_report(self):
 
     for word in sorted_words:
         print(f" {word:<15} :: {self.__frequencies[word]}")
+def main():
+    """Display the files selection menu, get the user's choice, and run the
+    WordAnalyzer on the selected file. Loops until the user exits
+    """
