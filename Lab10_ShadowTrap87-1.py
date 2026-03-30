@@ -57,3 +57,9 @@ def process_file(self):
                     self.__frequencies[word] = self.__frequencies.get(word, 0) + 1
 
         return True # Signal to the caller that processing succeeded
+    
+    except FileNotFoundError:
+        # Handles a race condition: file existed at .exists() check but was
+        #deleted before .open() could run
+        print(f"\n [Error] File disappeared during reading: {self.__path}")
+        return False
