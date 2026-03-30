@@ -105,7 +105,7 @@ class WordAnalyzer:
             print("\n--- Word Analyzer ---")
             print("Please select a file to analzye:")
             for key in files:
-                print(f" {key}, {labels[key]}")
+                print(f" {key}. {labels[key]}")
             print(f" {EXIT_KEY}. Exit")
 
             choice = input("\n Enter your choice (1-5): ").strip()
