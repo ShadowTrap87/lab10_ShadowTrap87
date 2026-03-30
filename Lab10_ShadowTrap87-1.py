@@ -81,54 +81,54 @@ class WordAnalyzer:
 
         for word in sorted_words:
             print(f" {word:<15} :: {self.__frequencies[word]}")
-    def main():
-        """Display the files selection menu, get the user's choice, and run the
-        WordAnalyzer on the selected file. Loops until the user exits
-        """
-        files = {
-            "1": Path ("monte_cristo.txt"),
-            "2": Path ("princess_mars.txt"),
-            "3": Path ("Tarzan.txt"),
-            "4": Path ("treasure_island.txt"),
-        }
+def main():
+    """Display the files selection menu, get the user's choice, and run the
+    WordAnalyzer on the selected file. Loops until the user exits
+    """
+    files = {
+        "1": Path ("monte_cristo.txt"),
+        "2": Path ("princess_mars.txt"),
+        "3": Path ("Tarzan.txt"),
+        "4": Path ("treasure_island.txt"),
+    }
 
-        labels = {
-            "1": "The Count of Monte Cristo",
-            "2": "A Princess of Mars",
-            "3": "Tarzan of the Apes",
-            "4": "Treasure Island",
-        }
+    labels = {
+        "1": "The Count of Monte Cristo",
+        "2": "A Princess of Mars",
+        "3": "Tarzan of the Apes",
+        "4": "Treasure Island",
+    }
 
-        EXIT_KEY = "5"
+    EXIT_KEY = "5"
 
-        while True:
-            print("\n--- Word Analyzer ---")
-            print("Please select a file to analzye:")
-            for key in files:
-                print(f" {key}. {labels[key]}")
-            print(f" {EXIT_KEY}. Exit")
+    while True:
+        print("\n--- Word Analyzer ---")
+        print("Please select a file to analzye:")
+        for key in files:
+            print(f" {key}. {labels[key]}")
+        print(f" {EXIT_KEY}. Exit")
 
-            choice = input("\n Enter your choice (1-5): ").strip()
+        choice = input("\n Enter your choice (1-5): ").strip()
 
-            if choice == EXIT_KEY:
-                print("\nGoodbye!")
-                break
+        if choice == EXIT_KEY:
+            print("\nGoodbye!")
+            break
 
-            if choice not in files:
-                print(f"\n Invalid choice. Please select from 1-{EXIT_KEY},")
-                input("\nPress Enter to return to the menu...")
-                continue
-
-            selected_path = files[choice]
-            print(f"\nProcessing '{selected_path.name}'...\n")
-
-            analyzer = WordAnalyzer(selected_path)
-            success = analyzer.process_file()
-
-            if success:
-                analyzer.print_report()
-            
+        if choice not in files:
+            print(f"\n Invalid choice. Please select from 1-{EXIT_KEY},")
             input("\nPress Enter to return to the menu...")
+            continue
+
+        selected_path = files[choice]
+        print(f"\nProcessing '{selected_path.name}'...\n")
+
+        analyzer = WordAnalyzer(selected_path)
+        success = analyzer.process_file()
+
+        if success:
+            analyzer.print_report()
+            
+        input("\nPress Enter to return to the menu...")
 
 if __name__ == "__main__":
     main()
