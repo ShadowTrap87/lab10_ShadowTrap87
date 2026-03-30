@@ -80,3 +80,4 @@ def print_report(self):
     sorted_words = sorted(self.__frequencies.key())
 
     for word in sorted_words:
+        print(f" {word:<15} :: {self.__frequencies[word]}")
