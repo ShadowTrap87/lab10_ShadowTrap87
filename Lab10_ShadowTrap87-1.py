@@ -124,3 +124,6 @@ def main():
 
         analyzer = WordAnalyzer(selected_path)
         success = analyzer.process_file()
+
+        if success:
+            analyzer.print_report()
