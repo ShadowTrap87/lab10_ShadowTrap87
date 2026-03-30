@@ -91,3 +91,10 @@ def main():
         "3": Path ("Tarzen.txt"),
         "4": Path ("treasure_island.txt"),
     }
+
+    labels = {
+        "1": "The Count of Monte Cristo",
+        "2": "A Princess of Mars",
+        "3": "Tarzan of the Apes",
+        "4": "Treasure Island",
+    }
