@@ -69,3 +69,10 @@ def process_file(self):
         # Gurantees the file handle is closed and system resources are freed.
         if fh:
             fh.close()
+
+    def print_report(self):
+        """Print each word and its frequency count in alphabetical order.
+        """
+        if not self.__frequencies:
+            print("\n (No words found in file.)")
+            return
