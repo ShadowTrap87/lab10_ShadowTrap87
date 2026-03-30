@@ -41,3 +41,6 @@ def process_file(self):
     
     translator = str.maketrans("", "", string.punctuation)
     fh = None
+
+    try:
+        fh = self.__path.open(encoding="utf-8")
