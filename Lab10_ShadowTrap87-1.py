@@ -38,3 +38,5 @@ def process_file(self):
     if not self.__path.exists():
         print(f"\n [Error] File not found: {self.__path}")
         return False
+    
+    translator = str.maketrans("", "", string.punctuation)
