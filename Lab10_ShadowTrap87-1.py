@@ -129,3 +129,6 @@ def main():
             analyzer.print_report()
         
         input("\nPress Enter to return to the menu...")
+
+if __name__ == "__main__":
+    main()
