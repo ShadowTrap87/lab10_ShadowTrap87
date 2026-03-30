@@ -100,3 +100,5 @@ def main():
     }
 
     EXIT_KEY = "5"
+
+    while True:
