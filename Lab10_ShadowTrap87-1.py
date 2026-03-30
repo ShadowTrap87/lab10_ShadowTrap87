@@ -109,3 +109,7 @@ def main():
         print(f" {EXIT_KEY}. Exit")
 
         choice = input("\n Enter your choice (1-5): ").strip()
+
+        if choice == EXIT_KEY:
+            print("\nGoodbye!")
+            break
