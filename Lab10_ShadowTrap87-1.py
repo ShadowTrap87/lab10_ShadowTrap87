@@ -88,7 +88,7 @@ class WordAnalyzer:
         files = {
             "1": Path ("monte_cristo.txt"),
             "2": Path ("princess_mars.txt"),
-            "3": Path ("Tarzen.txt"),
+            "3": Path ("Tarzan.txt"),
             "4": Path ("treasure_island.txt"),
         }
 
