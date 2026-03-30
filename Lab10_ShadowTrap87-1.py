@@ -44,8 +44,14 @@ def process_file(self):
 
     try:
         fh = self.__path.open(encoding="utf-8")
+        # Read one line at a time - memory efficient for large files
         for line in fh:
+            # Remove all punctuation, then convert entire line to lowercase
             clean = line.translate(translator).lower()
+
+            # Split the cleaned line into individual words on whitespace
             for word in clean.split():
+                # Skip empty strings and any stop words
                 if word and word not in self.__stop_words:
+                    # Count the word: get current count (default 0), add 1
                     self.__frequencies[word] = self.__frequencies.get(word, 0) + 1
