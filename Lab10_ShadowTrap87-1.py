@@ -44,3 +44,4 @@ def process_file(self):
 
     try:
         fh = self.__path.open(encoding="utf-8")
+        for line in fh:
