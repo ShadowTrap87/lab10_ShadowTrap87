@@ -22,8 +22,19 @@ def __init__(self, filepath, stop_words=None):
 
     Args:
         filepath (str or Path): Path to the text file to analyze
-        stop_words (list, optional): Words to exclude from the frequency count. Defaults to None.
+        stop_words (list, optional): Words to exclude from the frequency count. 
+        Defaults to None.
     """
     self.__path = Path(filepath)
     self.__frequencies = {}
     self.__stop_words = set(stop_words or [])
+def process_file(self):
+    """Reads and analyzes the text file, building the word frequency dictionary.
+
+    Returns:
+        bool: True if the file was read and processed successfully,
+        False if the file was not found or a FileNotFoundError occurred.
+    """
+    if not self.__path.exists():
+        print(f"\n [Error] File not found: {self.__path}")
+        return False
