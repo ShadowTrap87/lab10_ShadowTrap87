@@ -55,3 +55,5 @@ def process_file(self):
                 if word and word not in self.__stop_words:
                     # Count the word: get current count (default 0), add 1
                     self.__frequencies[word] = self.__frequencies.get(word, 0) + 1
+
+        return True # Signal to the caller that processing succeeded
