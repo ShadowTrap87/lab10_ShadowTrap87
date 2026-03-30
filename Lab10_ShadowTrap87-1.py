@@ -107,3 +107,5 @@ def main():
         for key in files:
             print(f" {key}, {labels[key]}")
         print(f" {EXIT_KEY}. Exit")
+
+        choice = input("\n Enter your choice (1-5): ").strip()
