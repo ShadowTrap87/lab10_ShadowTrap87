@@ -118,3 +118,6 @@ def main():
             print(f"\n Invalid choice. Please select from 1-{EXIT_KEY},")
             input("\nPress Enter to return to the menu...")
             continue
+
+        selected_path = files[choice]
+        print(f"\nProcessing '{selected_path.name}'...\n")
