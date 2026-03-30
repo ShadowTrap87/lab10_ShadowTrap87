@@ -85,3 +85,9 @@ def main():
     """Display the files selection menu, get the user's choice, and run the
     WordAnalyzer on the selected file. Loops until the user exits
     """
+    files = {
+        "1": Path ("monte_cristo.txt"),
+        "2": Path ("princess_mars.txt"),
+        "3": Path ("Tarzen.txt"),
+        "4": Path ("treasure_island.txt"),
+    }
