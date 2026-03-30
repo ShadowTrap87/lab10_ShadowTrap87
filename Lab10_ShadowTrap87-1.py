@@ -9,3 +9,11 @@ Date: 03/29/26
 
 import string
 from pathlib import Path
+
+class WordAnalyzer:
+    """Anayzes word frequencies in a plain text file
+
+    Reads the file line by line, strips the punctuation, converts to lowercase,
+    and counts how many times the word apperars. Results can be printed as an 
+    alphabetically sorted report.
+    """
