@@ -102,3 +102,8 @@ def main():
     EXIT_KEY = "5"
 
     while True:
+        print("\n--- Word Analyzer ---")
+        print("Please select a file to analzye:")
+        for key in files:
+            print(f" {key}, {labels[key]}")
+        print(f" {EXIT_KEY}. Exit")
