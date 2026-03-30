@@ -98,3 +98,5 @@ def main():
         "3": "Tarzan of the Apes",
         "4": "Treasure Island",
     }
+
+    EXIT_KEY = "5"
