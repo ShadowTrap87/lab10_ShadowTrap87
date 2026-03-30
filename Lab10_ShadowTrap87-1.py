@@ -70,11 +70,11 @@ def process_file(self):
         if fh:
             fh.close()
 
-    def print_report(self):
-        """Print each word and its frequency count in alphabetical order.
-        """
-        if not self.__frequencies:
-            print("\n (No words found in file.)")
-            return
+def print_report(self):
+    """Print each word and its frequency count in alphabetical order.
+    """
+    if not self.__frequencies:
+        print("\n (No words found in file.)")
+        return
         
-        sorted_words = sorted(self.__frequencies.key())
+    sorted_words = sorted(self.__frequencies.key())
