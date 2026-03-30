@@ -76,3 +76,5 @@ def process_file(self):
         if not self.__frequencies:
             print("\n (No words found in file.)")
             return
+        
+        sorted_words = sorted(self.__frequencies.key())
