@@ -63,3 +63,9 @@ def process_file(self):
         #deleted before .open() could run
         print(f"\n [Error] File disappeared during reading: {self.__path}")
         return False
+    
+    finally:
+        # Always executes
+        # Gurantees the file handle is closed and system resources are freed.
+        if fh:
+            fh.close()
