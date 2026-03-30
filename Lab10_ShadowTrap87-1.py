@@ -46,4 +46,6 @@ def process_file(self):
         fh = self.__path.open(encoding="utf-8")
         for line in fh:
             clean = line.translate(translator).lower()
-            
+            for word in clean.split():
+                if word and word not in self.__stop_words:
+                    self.__frequencies[word] = self.__frequencies.get(word, 0) + 1
