@@ -123,3 +123,4 @@ def main():
         print(f"\nProcessing '{selected_path.name}'...\n")
 
         analyzer = WordAnalyzer(selected_path)
+        success = analyzer.process_file()
