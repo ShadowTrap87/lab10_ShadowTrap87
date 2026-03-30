@@ -113,3 +113,8 @@ def main():
         if choice == EXIT_KEY:
             print("\nGoodbye!")
             break
+
+        if choice not in files:
+            print(f"\n Invalid choice. Please select from 1-{EXIT_KEY},")
+            input("\nPress Enter to return to the menu...")
+            continue
