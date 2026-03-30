@@ -127,3 +127,5 @@ def main():
 
         if success:
             analyzer.print_report()
+        
+        input("\nPress Enter to return to the menu...")
