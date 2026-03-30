@@ -77,7 +77,7 @@ class WordAnalyzer:
             print("\n (No words found in file.)")
             return
             
-        sorted_words = sorted(self.__frequencies.key())
+        sorted_words = sorted(self.__frequencies.keys())
 
         for word in sorted_words:
             print(f" {word:<15} :: {self.__frequencies[word]}")
